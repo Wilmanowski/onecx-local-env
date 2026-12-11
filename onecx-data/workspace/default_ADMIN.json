@@ -298,7 +298,7 @@
             {
               "productName": "onecx-notification",
               "appId": "onecx-notification-ui",
-              "name": "./NotificationConnectorComponent"
+              "name": "./OneCXNotificationConnectorComponent"
             }
           ]
         },

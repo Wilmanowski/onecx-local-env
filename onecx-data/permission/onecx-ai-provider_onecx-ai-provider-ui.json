@@ -225,6 +225,142 @@
       "resource": "TOOL",
       "action": "BACK",
       "description": "Navigate back in details of tool"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "CREATE",
+      "description": "Create configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "EDIT",
+      "description": "Edit configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "DELETE",
+      "description": "Delete configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "SAVE",
+      "description": "Update and save configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "IMPORT",
+      "description": "Import configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "EXPORT",
+      "description": "Export configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "VIEW",
+      "description": "View mode for configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "SEARCH",
+      "description": "Search configuration"
+    },
+    {
+      "resource": "CONFIGURATION",
+      "action": "BACK",
+      "description": "Back to configuration"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "CREATE",
+      "description": "Create mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "EDIT",
+      "description": "Edit mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "DELETE",
+      "description": "Delete mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "SAVE",
+      "description": "Update and save mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "IMPORT",
+      "description": "Import mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "EXPORT",
+      "description": "Export mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "VIEW",
+      "description": "View mode for mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "SEARCH",
+      "description": "Search mcpserver"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "BACK",
+      "description": "Navigate back in details of mcpserver"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "CREATE",
+      "description": "Create Dashboard item"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "EDIT",
+      "description": "Edit Dashboard item"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "DELETE",
+      "description": "Delete Dashboard item"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "SEARCH",
+      "description": "Search Dashboard items"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "VIEW",
+      "description": "View Dashboard item details"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "IMPORT",
+      "description": "Import Dashboard items"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "EXPORT",
+      "description": "Export Dashboard items"
+    },
+    {
+      "resource": "DASHBOARD",
+      "action": "BACK",
+      "description": "Navigate back in details of Dashboard item"
+    },
+    {
+      "resource": "MCPSERVER",
+      "action": "CHANGE_API_KEY",
+      "description": "Change ApiKey MCP Server"
     }
   ]
 }
+ 
