@@ -1,0 +1,13 @@
+[
+  {
+    "appId": "onecx-ai-provider-ui",
+    "slots": [
+      {
+        "name": "onecx-ai-provider-application-selector",
+        "description": "Select the application that owns an internal MCP server's permissions",
+        "deprecated": false,
+        "undeployed": false
+      }
+    ]
+  }
+]

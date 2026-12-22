@@ -1,0 +1,16 @@
+{
+  "appVersion": "xxx",
+  "appName": "OneCX Permission UI",
+  "description": "Select a product and application",
+  "contact": "onecx@1000kit.org",
+  "remoteBaseUrl": "/mfe/permission/",
+  "remoteEntry": "/mfe/permission/remoteEntry.js",
+  "note": "Imported MFE",
+  "exposedModule": "./OneCXApplicationSelectorComponent",
+  "technology": "WEBCOMPONENTMODULE",
+  "remoteName": "onecx-permission",
+  "tagName": "ocx-permission-application-selector",
+  "type": "COMPONENT",
+  "deprecated": false,
+  "undeployed": false
+}
